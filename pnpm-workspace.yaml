@@ -9,8 +9,8 @@ allowBuilds:
   unrs-resolver: false
 
 minimumReleaseAgeExclude:
-  - '@nuxt/*'
-  - nuxt-nightly
+  - nitro@3.0.261221-rc
+  - env-runner@0.3.13
 
 overrides:
   "@nuxt/kit@<5": "^4.6.0"
